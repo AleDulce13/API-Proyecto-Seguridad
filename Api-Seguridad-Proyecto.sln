@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36202.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Api-Seguridad-Proyecto", "Api-Seguridad-Proyecto\Api-Seguridad-Proyecto.csproj", "{51B0DE82-B885-4B52-BC45-9727D4538708}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{51B0DE82-B885-4B52-BC45-9727D4538708}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{51B0DE82-B885-4B52-BC45-9727D4538708}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{51B0DE82-B885-4B52-BC45-9727D4538708}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{51B0DE82-B885-4B52-BC45-9727D4538708}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {161238F3-B017-4DFC-8109-226C034BB1F2}
+	EndGlobalSection
+EndGlobal

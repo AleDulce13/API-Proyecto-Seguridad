@@ -1,0 +1,92 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Alejandra Sanchez\\source\\repos\\Api-Seguridad-Proyecto\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{51B0DE82-B885-4B52-BC45-9727D4538708}|Api-Seguridad-Proyecto\\Api-Seguridad-Proyecto.csproj|c:\\users\\alejandra sanchez\\source\\repos\\api-seguridad-proyecto\\api-seguridad-proyecto\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51B0DE82-B885-4B52-BC45-9727D4538708}|Api-Seguridad-Proyecto\\Api-Seguridad-Proyecto.csproj|solutionrelative:api-seguridad-proyecto\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51B0DE82-B885-4B52-BC45-9727D4538708}|Api-Seguridad-Proyecto\\Api-Seguridad-Proyecto.csproj|c:\\users\\alejandra sanchez\\source\\repos\\api-seguridad-proyecto\\api-seguridad-proyecto\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51B0DE82-B885-4B52-BC45-9727D4538708}|Api-Seguridad-Proyecto\\Api-Seguridad-Proyecto.csproj|solutionrelative:api-seguridad-proyecto\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51B0DE82-B885-4B52-BC45-9727D4538708}|Api-Seguridad-Proyecto\\Api-Seguridad-Proyecto.csproj|c:\\users\\alejandra sanchez\\source\\repos\\api-seguridad-proyecto\\api-seguridad-proyecto\\api-seguridad-proyecto.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{51B0DE82-B885-4B52-BC45-9727D4538708}|Api-Seguridad-Proyecto\\Api-Seguridad-Proyecto.csproj|solutionrelative:api-seguridad-proyecto\\api-seguridad-proyecto.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51B0DE82-B885-4B52-BC45-9727D4538708}|Api-Seguridad-Proyecto\\Api-Seguridad-Proyecto.csproj|c:\\users\\alejandra sanchez\\source\\repos\\api-seguridad-proyecto\\api-seguridad-proyecto\\api-seguridad-proyecto.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{51B0DE82-B885-4B52-BC45-9727D4538708}|Api-Seguridad-Proyecto\\Api-Seguridad-Proyecto.csproj|solutionrelative:api-seguridad-proyecto\\api-seguridad-proyecto.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Api-Seguridad-Proyecto.http",
+              "DocumentMoniker": "C:\\Users\\Alejandra Sanchez\\source\\repos\\Api-Seguridad-Proyecto\\Api-Seguridad-Proyecto\\Api-Seguridad-Proyecto.http",
+              "RelativeDocumentMoniker": "Api-Seguridad-Proyecto\\Api-Seguridad-Proyecto.http",
+              "ToolTip": "C:\\Users\\Alejandra Sanchez\\source\\repos\\Api-Seguridad-Proyecto\\Api-Seguridad-Proyecto\\Api-Seguridad-Proyecto.http",
+              "RelativeToolTip": "Api-Seguridad-Proyecto\\Api-Seguridad-Proyecto.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-12-09T07:14:03.18Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Api-Seguridad-Proyecto.csproj",
+              "DocumentMoniker": "C:\\Users\\Alejandra Sanchez\\source\\repos\\Api-Seguridad-Proyecto\\Api-Seguridad-Proyecto\\Api-Seguridad-Proyecto.csproj",
+              "RelativeDocumentMoniker": "Api-Seguridad-Proyecto\\Api-Seguridad-Proyecto.csproj",
+              "ToolTip": "C:\\Users\\Alejandra Sanchez\\source\\repos\\Api-Seguridad-Proyecto\\Api-Seguridad-Proyecto\\Api-Seguridad-Proyecto.csproj",
+              "RelativeToolTip": "Api-Seguridad-Proyecto\\Api-Seguridad-Proyecto.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-09T05:10:49.919Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Users\\Alejandra Sanchez\\source\\repos\\Api-Seguridad-Proyecto\\Api-Seguridad-Proyecto\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "Api-Seguridad-Proyecto\\Controllers\\UserController.cs",
+              "ToolTip": "C:\\Users\\Alejandra Sanchez\\source\\repos\\Api-Seguridad-Proyecto\\Api-Seguridad-Proyecto\\Controllers\\UserController.cs",
+              "RelativeToolTip": "Api-Seguridad-Proyecto\\Controllers\\UserController.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAqwFcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T05:09:06.316Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Alejandra Sanchez\\source\\repos\\Api-Seguridad-Proyecto\\Api-Seguridad-Proyecto\\Program.cs",
+              "RelativeDocumentMoniker": "Api-Seguridad-Proyecto\\Program.cs",
+              "ToolTip": "C:\\Users\\Alejandra Sanchez\\source\\repos\\Api-Seguridad-Proyecto\\Api-Seguridad-Proyecto\\Program.cs",
+              "RelativeToolTip": "Api-Seguridad-Proyecto\\Program.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T04:56:49.897Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
